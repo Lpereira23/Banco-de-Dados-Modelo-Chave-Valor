@@ -1,0 +1,17 @@
+scenario,metric,value,unit
+single_node_put,operations,20,count
+single_node_put,average_latency,3.43,ms
+single_node_put,min_latency,2.773,ms
+single_node_put,max_latency,7.266,ms
+replicated_put_two_nodes,operations,20,count
+replicated_put_two_nodes,average_latency,9.09,ms
+replicated_put_two_nodes,min_latency,5.715,ms
+replicated_put_two_nodes,max_latency,21.229,ms
+offline_peer_recovery,initial_put_latency,2329.424,ms
+offline_peer_recovery,stored_for_retry,True,boolean
+offline_peer_recovery,recovered,True,boolean
+offline_peer_recovery,recovery_time,2833.627,ms
+explicit_sync,found_before_sync,False,boolean
+explicit_sync,sync_latency,22.089,ms
+explicit_sync,applied_items,1,count
+explicit_sync,found_after_sync,True,boolean
